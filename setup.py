@@ -15,12 +15,10 @@ setup(
         "ab1_parser",
         "alignment",
         "mutation_analysis",
-        "visualization",
         "main",
     ],
     install_requires=[
         "biopython>=1.80",
-        "matplotlib>=3.5",
         "numpy>=1.20",
         "openpyxl>=3.0",
     ],

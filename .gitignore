@@ -3,3 +3,7 @@ venv/
 *.egg-info/
 *.pyc
 .DS_Store
+*.ab1
+*.dna
+*.xlsx
+~$*
